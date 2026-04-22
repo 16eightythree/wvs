@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <radialGradient id="body" cx="50%" cy="42%" r="62%">
+      <stop offset="0%" stop-color="#ffb49b"/>
+      <stop offset="60%" stop-color="#ef8b6c"/>
+      <stop offset="100%" stop-color="#d15a3e"/>
+    </radialGradient>
+    <radialGradient id="cheek" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff8a70" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#ff8a70" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- shadow -->
+  <ellipse cx="80" cy="140" rx="36" ry="5" fill="#000" opacity="0.08"/>
+  <!-- tentacle arms -->
+  <g fill="url(#body)">
+    <path d="M42,96 C34,118 26,124 24,134 C28,132 34,128 40,122 C40,130 38,136 42,140 C46,134 48,126 50,118 Z"/>
+    <path d="M58,108 C52,126 50,132 54,140 C58,134 60,126 62,120 C64,128 66,132 70,136 C70,126 68,118 66,110 Z"/>
+    <path d="M94,110 C96,120 98,128 98,136 C102,132 104,126 106,118 C108,126 110,132 114,138 C112,128 110,118 106,108 Z"/>
+    <path d="M118,96 C120,108 122,116 126,124 C130,120 132,114 132,108 C136,114 140,120 144,122 C142,114 136,108 130,98 Z"/>
+  </g>
+  <!-- body -->
+  <path d="M36,80 C36,50 56,30 80,30 C104,30 124,50 124,80 C124,98 116,108 104,110 C94,112 86,108 80,108 C74,108 66,112 56,110 C44,108 36,98 36,80 Z"
+        fill="url(#body)"/>
+  <!-- head highlight -->
+  <ellipse cx="66" cy="54" rx="18" ry="10" fill="#fff" opacity="0.28"/>
+  <!-- cheeks -->
+  <circle cx="58" cy="80" r="8" fill="url(#cheek)"/>
+  <circle cx="102" cy="80" r="8" fill="url(#cheek)"/>
+  <!-- eyes -->
+  <g fill="#2b1a13">
+    <ellipse cx="68" cy="70" rx="4.5" ry="5.5"/>
+    <ellipse cx="92" cy="70" rx="4.5" ry="5.5"/>
+  </g>
+  <g fill="#fff">
+    <circle cx="69.6" cy="68" r="1.4"/>
+    <circle cx="93.6" cy="68" r="1.4"/>
+  </g>
+  <!-- smile -->
+  <path d="M74,84 Q80,90 86,84" stroke="#2b1a13" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <!-- sparkle -->
+  <g fill="#fff" opacity="0.9">
+    <path d="M118,44 l2,5 5,2 -5,2 -2,5 -2,-5 -5,-2 5,-2 z"/>
+    <circle cx="46" cy="40" r="2"/>
+  </g>
+</svg>
